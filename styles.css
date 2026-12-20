@@ -1,0 +1,57 @@
+
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6f0;color:#183d35;font:15px/1.55 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+header,footer,.flex,.line{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{background:#123c33;color:#fff;padding:22px max(5%, (100% - 1120px)/2)}
+header strong{font:23px Georgia;letter-spacing:3px}
+header span{color:#cce3ce;font-size:13px}
+main,footer{width:min(90%,1120px);margin:auto}
+main{padding:50px 0}
+footer{border-top:1px solid #d6dcd3;padding:22px 0;font-size:13px;color:#536861}
+h1,h2,h3,p{margin:0}
+h1,h2{font:normal 46px/1.16 Georgia;letter-spacing:-1.5px}
+h2{font-size:29px;letter-spacing:-.6px}
+small{display:block;text-transform:uppercase;letter-spacing:1.8px;font-weight:600;color:#65786e;margin-bottom:10px}
+p{color:#597068;margin:12px 0 22px}
+.pill{border:1px solid #c8d2c8;border-radius:40px;padding:8px 17px;font-size:14px}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:30px}
+article{background:white;border:1px solid #dce1d8;border-radius:18px;padding:32px}
+#drop{display:grid;place-items:center;text-align:center;background:#e9f0e6;border:1.5px dashed #87a391;padding:46px 25px}
+#drop.over{background:#d1e7cb}
+svg{display:block;margin:0 auto 22px}
+button{background:#154e40;color:white;border:0;border-radius:9px;font:600 15px Arial;padding:15px 24px;cursor:pointer}
+button:hover{background:#286857}
+.quiet{background:transparent;color:#214b41;border:1px solid #abc0b5}
+.quiet:hover{background:#ebf1e9}
+.line{padding:16px 0;border-bottom:1px solid #e6ebe5;justify-content:start}
+.num{background:#f1f3ed;color:#547567;font-size:13px;border-radius:10px;padding:11px}
+.sub{color:#65776e;font-size:13px;display:block}
+.line:last-child{border:0}
+.notice{padding:16px 0;color:#993816}
+.stats{background:#123c33;color:#fff;display:grid;grid-template-columns:repeat(3,1fr);border-radius:16px;padding:26px;margin-top:26px;gap:20px}
+.stats small{color:#bdd7c8}
+.stats b{font:30px Georgia}
+.stats div{padding-left:12px}
+.stats div:last-child{color:#e6edaa}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:9px 5px;text-align:left;border-bottom:1px solid #edf0ed}
+td:last-child,th:last-child{text-align:right}
+.total{background:#edf4ea;font-weight:bold}
+.check{background:#dcf0df;border-radius:8px;padding:12px;margin:18px 0}
+.bad{background:#ffe7d2;color:#893510}
+summary{cursor:pointer;font-weight:600}
+details{margin-top:20px}
+#report article{padding:24px}
+#report h2{margin-bottom:16px}
+[hidden]{display:none!important}
+
+@media(max-width:800px){.grid,.stats{grid-template-columns:1fr}
+.flex,footer{align-items:start;flex-wrap:wrap}
+header strong{font-size:17px}
+h1{font-size:36px}
+article{padding:20px}
+main{padding:28px 0}
+td{overflow-wrap:anywhere}
+header span{font-size:11px}
+}
+

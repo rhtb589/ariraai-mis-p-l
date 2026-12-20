@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Maison Vey · Brand MIS</title>
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><strong>MAISON VEY</strong><span>● &nbsp; Local processing only</span></header>
+<main><div class="flex"><div><small>Larkspur Lifestyle Pvt. Ltd.</small><h1>Brand MIS</h1></div><span class="pill">March 2026 &nbsp; · &nbsp; INR</span></div>
+<section id="start"><div class="grid">
+<article id="drop"><div>
+<svg width="76" height="76" viewBox="0 0 76 76" fill="none" stroke="#225644" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="38" cy="38" r="38" fill="#d4e6d1" stroke="none"/><path d="M23 43v10h30V43M38 44V22m-10 10 10-10 10 10"/></svg>
+<h2>Import your workbooks</h2><p>Drop all three Excel files here or select them together.</p><button id="choose">Choose files</button><input hidden id="files" type="file" multiple accept=".xlsx"><p class="sub">.xlsx only &nbsp; · &nbsp; Up to 4 MB each</p></div></article>
+<article><small>Required inputs</small><h2>Monthly profit & loss</h2>
+<div class="line"><span class="num">01</span><div><b>Tally P&amp;L export</b><span class="sub">Purchases, expenses and sales ledger</span></div></div>
+<div class="line"><span class="num">02</span><div><b>Sales register</b><span class="sub">Sales, returns and GST</span></div></div>
+<div class="line"><span class="num">03</span><div><b>Stock &amp; ledger map</b><span class="sub">Inventory ownership and expense categories</span></div></div>
+</article></div><p>After import, review margins and the Tally reconciliation, then download the completed Brand MIS workbook.</p></section>
+<div id="message" role="status" class="notice" hidden></div>
+<section id="report" hidden><div class="stats" id="stats"></div>
+<div class="grid"><article><div class="flex" style="flex-wrap:wrap;margin-bottom:16px"><h2 style="margin:0">Profit &amp; loss</h2><button id="downloadPL" aria-label="Download profit and loss as Excel" style="padding:11px 15px">Download Excel ↓</button></div><table id="pl"></table></article><div><article><h2>Sales reconciliation</h2><div id="status" class="check"></div><table id="audit"></table></article><br><article><h2>Source checks</h2><div id="notes"></div><details><summary>Ledger mapping</summary><table id="mapping"></table></details></article></div></div>
+<br><div class="flex"><button class="quiet" id="clear">Clear session</button><button id="save">Download full MIS ↓</button></div></section>
+</main><footer><span>Files stay in this browser tab. Clear the session to remove results.</span><span>Keep exported workbooks private.</span></footer>
+<script src="jszip.min.js"></script>
+<script src="templates/brand-mis.js"></script>
+<script src="templates/profit-and-loss.js"></script>
+<script src="domain/validation.js"></script>
+<script src="excel/workbook-reader.js"></script>
+<script src="domain/sales-register.js"></script>
+<script src="domain/closing-stock.js"></script>
+<script src="domain/opening-stock-and-ledger-map.js"></script>
+<script src="domain/tally-ledgers.js"></script>
+<script src="domain/brand-mis.js"></script>
+<script src="excel/brand-mis.js"></script>
+<script src="excel/profit-and-loss.js"></script>
+<script src="excel/workbook-export.js"></script>
+<script src="ui/download.js"></script>
+<script src="ui/report.js"></script>
+<script src="ui/import.js"></script>
+<script src="app.js"></script>
+</body></html>
